@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "commonName": "Araña de rincón",
+    "scientificName": "Loxosceles laeta",
+    "dangerous": true,
+    "habitat": "Zonas interiores de casas, lugares oscuros y secos",
+    "regions": "Zona centro y norte (principalmente urbana)",
+    "whatToDo": "Evitar manipular. Sacudir ropa/zapatos. En mordedura, ir a urgencias.",
+    "myths": "No es agresiva; muerde en defensa cuando queda atrapada.",
+    "funFact": "Se esconde en rincones y detrás de muebles."
+  },
+  {
+    "id": 2,
+    "commonName": "Araña tigre",
+    "scientificName": "Scytodes globula",
+    "dangerous": false,
+    "habitat": "Interiores, muros y rincones",
+    "regions": "Varias zonas del país (común en casas)",
+    "whatToDo": "Es inofensiva. Se puede reubicar con un vaso y papel.",
+    "myths": "No “salta” a atacar; es más bien lenta.",
+    "funFact": "Caza “escupiendo” seda pegajosa a su presa."
+  },
+  {
+    "id": 3,
+    "commonName": "Araña lobo",
+    "scientificName": "Lycosidae (familia)",
+    "dangerous": false,
+    "habitat": "Jardines, pasto, suelos",
+    "regions": "Amplia distribución",
+    "whatToDo": "No peligrosa. Evitar aplastarla; es control natural de insectos.",
+    "myths": "No es tarántula; solo se parece.",
+    "funFact": "Las hembras cargan a sus crías sobre el abdomen."
+  },
+  {
+    "id": 4,
+    "commonName": "Araña pollito",
+    "scientificName": "Grammostola (género)",
+    "dangerous": false,
+    "habitat": "Suelos, cuevas y zonas naturales",
+    "regions": "Zonas específicas según especie",
+    "whatToDo": "No es de riesgo grave. No molestar; observar a distancia.",
+    "myths": "No es “asesina”; suele ser tranquila.",
+    "funFact": "Puede vivir varios años y es de movimiento pausado."
+  }
+]

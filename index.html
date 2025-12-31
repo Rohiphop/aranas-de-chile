@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arañas de Chile</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div>
+        <h1 class="title">Arañas de Chile</h1>
+        <p class="subtitle">Guía simple, educativa y sin pánico: identifica, aprende y cuida.</p>
+      </div>
+
+      <div class="badge">
+        <span class="badge__dot"></span>
+        <span class="badge__text">Datos en JSON • Cards • Modal • Filtros</span>
+      </div>
+      <button id="themeToggle" class="icon-btn" title="Cambiar tema">
+        🌙
+      </button>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="input">
+        <label for="search">Buscar</label>
+        <input id="search" type="text" placeholder="Ej: rincón, lobo, pollito..." autocomplete="off"/>
+      </div>
+
+      <div class="input">
+        <label for="dangerFilter">Peligrosidad</label>
+        <select id="dangerFilter">
+          <option value="all">Todas</option>
+          <option value="dangerous">Peligrosas</option>
+          <option value="not">No peligrosas</option>
+        </select>
+      </div>
+
+      <button id="clearBtn" class="btn" type="button">Limpiar</button>
+    </section>
+
+    <section class="note">
+      <strong>Nota:</strong> Este sitio es informativo y no reemplaza consejo médico/veterinario.
+      Si hay mordedura o reacción, busca ayuda profesional.
+    </section>
+
+    <section>
+      <div class="meta">
+        <span id="count">0 resultados</span>
+        <span class="muted">Tip: haz click en una tarjeta para ver detalles.</span>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <div id="empty" class="empty hidden">
+        <p><strong>No encontré nada</strong> con esos filtros.</p>
+        <p class="muted">Prueba otra palabra o deja “Todas”.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" aria-hidden="true"></div>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__header">
+      <h2 id="modalTitle" class="modal__title">Detalle</h2>
+      <button id="closeModal" class="icon-btn" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="modalBody" class="modal__body"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="muted">Hecho para portafolio • Frontend Vanilla</span>
+      <a class="link" href="#" id="year"></a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
